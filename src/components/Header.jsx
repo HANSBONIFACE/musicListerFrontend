@@ -95,7 +95,7 @@ function Header({email}) {
                 Login
               </Button>
               </Link>
-              <h1>Hi, {ename}</h1>
+                 {ename && <h1>Hi, {ename}</h1>}
             </Tooltip>
             <Menu
               sx={{ mt: '45px' }}
